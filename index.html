@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Arcade — Jogos dos Estudantes</title>
+
+    <link
+        rel="stylesheet"
+        href="arcade.css"
+    >
+</head>
+
+<body>
+
+    <main id="menu">
+
+        <header>
+            <h1>ARCADE</h1>
+
+            <p>
+                Jogos desenvolvidos pelos estudantes
+            </p>
+        </header>
+
+        <div id="controle-status">
+            PRESSIONE UM BOTÃO DO CONTROLE
+        </div>
+
+        <section
+            id="lista-jogos"
+            class="jogos"
+        >
+        </section>
+
+        <footer>
+
+            <span>
+                🕹️ DIRECIONAL — SELECIONAR
+            </span>
+
+            <span>
+                A / START — JOGAR
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <section
+        id="jogo"
+        class="jogo-tela"
+    >
+
+        <iframe
+            id="game-frame"
+            title="Jogo"
+        ></iframe>
+
+        <div class="mensagem-menu">
+            MENU — VOLTAR
+        </div>
+
+    </section>
+
+    <script src="arcade.js"></script>
+
+</body>
+
+</html>
